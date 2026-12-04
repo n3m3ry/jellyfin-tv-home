@@ -1,0 +1,25 @@
+{
+  "name": "jellyfin-tv-home",
+  "appName": "Jellyfin Home",
+  "version": "1.0.0",
+  "description": "Opens a home Jellyfin server's own web page on a Samsung TV, so server plugins like Home Screen Sections show.",
+  "packageType": "mods",
+  "websiteURL": "http://192.168.1.13:8096/web/",
+  "main": "userScript.js",
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaFastForward",
+    "MediaRewind",
+    "MediaTrackNext",
+    "MediaTrackPrevious",
+    "ColorF0Red",
+    "ColorF1Green",
+    "ColorF2Yellow",
+    "ColorF3Blue"
+  ],
+  "keywords": ["tizenbrew", "jellyfin"],
+  "license": "MIT"
+}
